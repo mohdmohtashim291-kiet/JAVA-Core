@@ -1,0 +1,11 @@
+package string;
+public class StringDemo {
+    public static void main(String[] args){
+        int b=1011001;
+        String str =  String.valueOf(b); 
+        System.out.println(str.matches("[01]+"));
+
+
+
+    }
+}
